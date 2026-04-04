@@ -1,0 +1,10 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema-jsonc.json",
+  "ignoreExportsUsedInFile": true,
+  "ignore": [
+    // Standalone maintenance/data-pipeline scripts run manually via CLI
+    "scripts/**",
+    // Global type declarations
+    "src/env.d.ts"
+  ]
+}
