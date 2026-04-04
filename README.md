@@ -12,6 +12,8 @@ Right now this is:
 - Biome 
 - knip
 - vitest
+- Github Pages
+- Github Actions for PR previews
 
 This setup works well for manual coding, but particularly shines with Copilot + Claude Opus 4.6
 due to the layers of strict checks which help LLMs write proper code. `.github/copilot-instructions.md` is
