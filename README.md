@@ -1,15 +1,21 @@
 # frontend-template
 
 This template contains a minimal setup of Evan's currently-favored stack for building
-small (SSG) frontend projects.
+small (SSG) frontend projects!
 
 Right now this is:
 - pnpm
 - Vite
 - React
 - TypeScript
-- Biome 
 - vscode
+- Biome 
+- knip
+- vitest
+
+This setup works well for manual coding, but particularly shines with Copilot + Claude Opus 4.6
+due to the layers of strict checks which help LLMs write proper code. `.github/copilot-instructions.md` is
+included and describes the intended workflow.
 
 ## Quick start
 
@@ -29,21 +35,9 @@ Visit http://localhost:5900 to see if it works!
 
 ## Commands
 
-To typecheck the full project:
+To format the codebase and run all checks (tsc + biome + knip + vitest)
 
 ```
-pnpm tsc
-```
-
-To check linting and formatting:
-
-```
-pnpm biome
-```
-
-To fix formatting automatically:
-
-```
-pnpm format
+pnpm checks
 ```
 
